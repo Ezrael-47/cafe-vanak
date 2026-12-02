@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171817">
+  <title>کافه ونک | منو</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="صفحه اصلی کافه ونک">کافه ونک</a>
+    <a class="header-link" href="#menu">مشاهده منو</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">قهوه و خوراکی، هر روز</p>
+      <h1 id="hero-title">منوی کافه ونک</h1>
+      <p class="hero-description">
+        برای یک مکث کوتاه، یک فنجان قهوه یا چیزی خوشمزه انتخاب کن.
+      </p>
+      <a class="primary-button" href="#menu">رفتن به منو</a>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">انتخاب کن</p>
+          <h2 id="menu-title">منوی ما</h2>
+        </div>
+        <p class="menu-caption">قیمت‌ها به تومان هستند.</p>
+      </div>
+
+      <div class="menu-controls">
+        <div class="category-list" role="group" aria-label="فیلتر دسته‌بندی">
+          <button class="category-button is-active" type="button"
+            data-category="all" aria-pressed="true">همه</button>
+          <button class="category-button" type="button"
+            data-category="coffee" aria-pressed="false">قهوه</button>
+          <button class="category-button" type="button"
+            data-category="cold" aria-pressed="false">نوشیدنی سرد</button>
+          <button class="category-button" type="button"
+            data-category="tea" aria-pressed="false">چای و ماچا</button>
+          <button class="category-button" type="button"
+            data-category="food" aria-pressed="false">خوراکی</button>
+        </div>
+
+        <label class="search-box">
+          <span class="sr-only">جست‌وجو در منو</span>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="جست‌وجو در منو"
+            autocomplete="off"
+          >
+          <button
+            class="clear-search"
+            id="clear-search"
+            type="button"
+            aria-label="پاک کردن جست‌وجو"
+            hidden
+          >پاک کردن</button>
+        </label>
+      </div>
+
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="menu-grid" id="menu-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>
+        موردی پیدا نشد. عبارت دیگری را جست‌وجو کنید.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#">کافه ونک</a>
+    <p>منوی کافه ونک</p>
+  </footer>
+</body>
+</html>
